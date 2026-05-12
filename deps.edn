@@ -1,0 +1,14 @@
+{:paths ["src" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        com.clojure-goes-fast/clj-java-decompiler {:mvn/version "0.3.7"}
+        jise/jise  {:git/url "https://github.com/athos/JiSE.git"
+                    :sha "b487947d8c367c12c284586c6e11aaeddb4132f5"}
+        org.clojure/tools.macro {:mvn/version "0.2.2"}}
+ :aliases
+ {:build {:deps {io.github.clojure/tools.build
+                 {:git/tag "v0.9.2" :git/sha "fe6b140"}}
+          :ns-default build}
+  :test {:extra-paths ["test"]
+         :extra-deps {org.clojure/test.check {:mvn/version "1.1.1"}
+                      io.github.cognitect-labs/test-runner
+                      {:git/tag "v0.5.1" :git/sha "dfb30dd"}}}}}
